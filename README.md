@@ -16,8 +16,7 @@ Users can save history, share, and reuse QR codes.
 ## 📸 Screenshot
 
 ### Homepage
-![Homepage](./public/home.png)
-
+![Homepage](./image.png)
 
 ---
 
@@ -26,6 +25,3 @@ Users can save history, share, and reuse QR codes.
 - **TailwindCSS**
 - **react-qr-code**
 - **LocalStorage**
-
----
-
